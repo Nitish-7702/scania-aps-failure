@@ -1,0 +1,37 @@
+{
+  "recommended_model": "HGB lr=0.05 leaves=63 + n_missing",
+  "threshold": 0.00048074320353861,
+  "test_faults_total": 375,
+  "faults_caught": 370,
+  "faults_missed": 5,
+  "unnecessary_inspections": 540,
+  "total_flags": 910,
+  "total_cost": 7900,
+  "cost_per_1000": 493.75,
+  "vs_flag_none": {
+    "cost": 187500,
+    "change": -179600,
+    "pct_change": -95.78666666666666
+  },
+  "vs_flag_all": {
+    "cost": 156250,
+    "change": -148350,
+    "pct_change": -94.944
+  },
+  "same_model_at_0.50": {
+    "TP": 290,
+    "FN": 85,
+    "FP": 15,
+    "cost": 42650
+  },
+  "threshold_effect_on_test": {
+    "extra_faults_caught": 80,
+    "extra_inspections": 525,
+    "cost_change": -34750,
+    "pct_change": -81.47713950762017
+  },
+  "precision": 0.4065934065934066,
+  "recall": 0.9866666666666667,
+  "average_precision": 0.9275078833742317,
+  "accuracy": 0.9659375
+}

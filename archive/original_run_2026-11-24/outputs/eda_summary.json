@@ -1,0 +1,163 @@
+{
+  "n_pos": 1000,
+  "n_neg": 59000,
+  "prevalence": 0.016666666666666666,
+  "total_cells": 10200000,
+  "missing_cells": 850015,
+  "missing_cell_fraction": 0.08333480392156863,
+  "complete_rows": 591,
+  "complete_rows_pos": 76,
+  "complete_rows_neg": 515,
+  "rows_with_any_missing": 59409,
+  "predictors_with_any_missing": 169,
+  "predictors_without_missing": [
+    "aa_000"
+  ],
+  "predictors_missing_over_50pct": 8,
+  "predictors_missing_over_20pct": 24,
+  "identical_missing_patterns_top5": [
+    10286,
+    8854,
+    8478,
+    3485,
+    2949
+  ],
+  "constant_predictors": [
+    "cd_000"
+  ],
+  "near_constant_predictors_modal_ge_99pct": [
+    "ag_000",
+    "ak_000",
+    "as_000",
+    "au_000",
+    "ay_000",
+    "ay_009",
+    "ch_000",
+    "cr_000",
+    "dj_000",
+    "dk_000",
+    "dl_000",
+    "dm_000",
+    "dz_000",
+    "ef_000",
+    "eg_000"
+  ],
+  "predictors_with_negative_values": [],
+  "predictors_all_integer_valued": 165,
+  "median_skewness": 17.530262231185223,
+  "predictors_skew_gt_10": 114,
+  "max_observed_value": 8584297742.0,
+  "predictor_with_max_value": "ad_000",
+  "median_zero_share": 0.1323032921983937,
+  "observed_zero_cells": 3255175,
+  "duplicate_full_rows": 0,
+  "duplicate_predictor_rows": 0,
+  "duplicate_predictor_rows_conflicting_labels": 0,
+  "cd_000": {
+    "observed_unique_values": [
+      1209600.0
+    ],
+    "n_missing": 676,
+    "n_missing_pos": 43,
+    "n_missing_neg": 633,
+    "pos_rate_when_missing": 0.06360946745562131,
+    "pos_rate_when_present": 0.016131751061964805
+  },
+  "predictors_max_over_10x_p99": 88,
+  "rows_with_any_value_above_p99_9": 2614,
+  "pos_rate_rows_with_extreme": 0.25822494261667944,
+  "pos_rate_rows_without_extreme": 0.0056634022235388425,
+  "histogram_groups_inferred": {
+    "ag": [
+      "ag_000",
+      "ag_001",
+      "ag_002",
+      "ag_003",
+      "ag_004",
+      "ag_005",
+      "ag_006",
+      "ag_007",
+      "ag_008",
+      "ag_009"
+    ],
+    "ay": [
+      "ay_000",
+      "ay_001",
+      "ay_002",
+      "ay_003",
+      "ay_004",
+      "ay_005",
+      "ay_006",
+      "ay_007",
+      "ay_008",
+      "ay_009"
+    ],
+    "az": [
+      "az_000",
+      "az_001",
+      "az_002",
+      "az_003",
+      "az_004",
+      "az_005",
+      "az_006",
+      "az_007",
+      "az_008",
+      "az_009"
+    ],
+    "ba": [
+      "ba_000",
+      "ba_001",
+      "ba_002",
+      "ba_003",
+      "ba_004",
+      "ba_005",
+      "ba_006",
+      "ba_007",
+      "ba_008",
+      "ba_009"
+    ],
+    "cn": [
+      "cn_000",
+      "cn_001",
+      "cn_002",
+      "cn_003",
+      "cn_004",
+      "cn_005",
+      "cn_006",
+      "cn_007",
+      "cn_008",
+      "cn_009"
+    ],
+    "cs": [
+      "cs_000",
+      "cs_001",
+      "cs_002",
+      "cs_003",
+      "cs_004",
+      "cs_005",
+      "cs_006",
+      "cs_007",
+      "cs_008",
+      "cs_009"
+    ],
+    "ee": [
+      "ee_000",
+      "ee_001",
+      "ee_002",
+      "ee_003",
+      "ee_004",
+      "ee_005",
+      "ee_006",
+      "ee_007",
+      "ee_008",
+      "ee_009"
+    ]
+  },
+  "irregular_names": [
+    "am_0",
+    "ec_00"
+  ],
+  "pairs_abs_spearman_gt_0_95": 178,
+  "pairs_abs_spearman_gt_0_99": 19,
+  "n_pairs_evaluated": 14192
+}

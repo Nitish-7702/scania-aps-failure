@@ -1,0 +1,44 @@
+{
+  "rows": 16000,
+  "labels_identical_row_by_row": true,
+  "positives_in_csv": 375,
+  "class_values_in_csv": [
+    "neg",
+    "pos"
+  ],
+  "archived_rows_reproduced": 6,
+  "mismatches": [],
+  "benchmarks": {
+    "flag_none": {
+      "n": 16000,
+      "TP": 0,
+      "FP": 0,
+      "FN": 375,
+      "TN": 15625,
+      "flagged": 0,
+      "total_cost": 187500,
+      "cost_per_1000": 11718.75,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.9765625,
+      "average_precision": NaN
+    },
+    "flag_all": {
+      "n": 16000,
+      "TP": 375,
+      "FP": 15625,
+      "FN": 0,
+      "TN": 0,
+      "flagged": 16000,
+      "total_cost": 156250,
+      "cost_per_1000": 9765.625,
+      "precision": 0.0234375,
+      "recall": 1.0,
+      "f1": 0.04580152671755725,
+      "accuracy": 0.0234375,
+      "average_precision": NaN
+    }
+  },
+  "max_abs_AP_difference_due_to_6sf_rounding": 3.395313394660704e-06
+}

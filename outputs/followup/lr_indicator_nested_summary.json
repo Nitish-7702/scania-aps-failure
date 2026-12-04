@@ -1,0 +1,39 @@
+{
+  "protocol": "nested: 5 outer stratified folds (seed 42, identical to original) x 5 inner stratified folds (seed 42); threshold chosen on inner OOF scores, applied to untouched outer fold",
+  "baseline_total_cost": 47300,
+  "indicator_total_cost": 41960,
+  "total_paired_difference_indicator_minus_baseline": -5340,
+  "relative_change": -0.11289640591966173,
+  "folds_improved": 4,
+  "folds_worse": 1,
+  "folds_equal": 0,
+  "per_fold_difference": [
+    310,
+    -2290,
+    -1130,
+    -1150,
+    -1080
+  ],
+  "mean_fold_difference": -1068.0,
+  "sd_fold_difference": 922.3448378995787,
+  "baseline_FN_total": 48,
+  "indicator_FN_total": 46,
+  "baseline_FP_total": 2330,
+  "indicator_FP_total": 1896,
+  "baseline_flagged_total": 3282,
+  "indicator_flagged_total": 2850,
+  "baseline_mean_AP": 0.8082222000033348,
+  "indicator_mean_AP": 0.8284382772980958,
+  "convergence_warnings_total": 0,
+  "indicator_columns_per_outer_fit": [
+    168,
+    168,
+    168,
+    168,
+    168
+  ],
+  "runtime_seconds": 97.8,
+  "sklearn": "1.9.1",
+  "decision_rule_stated_in_advance": "keep indicators only if total nested cost is lower AND cost is lower in at least 3 of 5 outer folds",
+  "supports_keeping_indicators": true
+}

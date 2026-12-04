@@ -1,0 +1,4 @@
+Place the original, unmodified file here:
+  aps_failure_at_scania_trucks.zip
+Source: https://archive.ics.uci.edu/dataset/421/aps+failure+at+scania+trucks (DOI 10.24432/C51S51)
+SHA-256 of the file used: 5504d0402f54faaf97ac0ca085a621645763f5cfea2eb29c592b057d43d4db89

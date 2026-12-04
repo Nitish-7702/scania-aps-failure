@@ -1,0 +1,60 @@
+{
+  "bootstrap_seed_stratified": 20261124,
+  "bootstrap_seed_unstratified": 20261125,
+  "replicates": 10000,
+  "stratified_by_true_class": true,
+  "uses_frozen_test_predictions_and_score_cutoffs": true,
+  "class_counts_held_fixed": {
+    "pos": 375,
+    "neg": 15625
+  },
+  "hgb_cost_ci": [
+    5940.0,
+    10310.249999999996
+  ],
+  "hgb_cost_replicate_min_max": [
+    4830.0,
+    12550.0
+  ],
+  "hgb_fn_observed_on_test": 5,
+  "hgb_fn_central_95pct": [
+    1.0,
+    10.0
+  ],
+  "hgb_fn_replicate_min_max": [
+    0,
+    14
+  ],
+  "saving_comparator": "Saving of selected boosting (score cut-off 0.00048) over selected logistic regression (C=0.1 log1p, score cut-off 0.0287) on the official test set: logistic cost minus boosting cost",
+  "saving_ci": [
+    3179.75,
+    11150.249999999996
+  ],
+  "saving_replicate_min_max": [
+    130.0,
+    14760.0
+  ],
+  "saving_replicates_le_0": 0,
+  "saving_ci_crosses_zero": false,
+  "recall_wilson": [
+    0.9691720061365563,
+    0.9942917106810762
+  ],
+  "recall_clopper_pearson": [
+    0.9691602932531743,
+    0.995656908439683
+  ],
+  "recall_bootstrap": [
+    0.9733333333333334,
+    0.9973333333333333
+  ],
+  "unstratified_hgb_cost_ci": [
+    5890.0,
+    10380.249999999996
+  ],
+  "unstratified_saving_ci": [
+    3130.0,
+    11280.0
+  ],
+  "unstratified_saving_replicates_le_0": 1
+}

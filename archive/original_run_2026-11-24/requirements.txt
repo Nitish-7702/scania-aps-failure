@@ -1,0 +1,13 @@
+# Versions actually used for the recorded run (Python 3.13.18, Linux)
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+joblib==1.6.0
+threadpoolctl==3.7.0
+# Only needed to build/execute the notebook (python build_notebook.py)
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0
+jupyter_client==8.10.0

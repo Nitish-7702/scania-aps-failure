@@ -1,0 +1,3 @@
+algorithm,config,crossfit_cost_without,crossfit_cost_with,change,pooled_cost_without,pooled_cost_with,AP_without,AP_with,FN_without,FN_with,FP_without,FP_with,folds_improved,folds_worse,folds_equal,per_fold_change,adopted
+logistic_regression,LR C=0.1 log1p,46030,48720,2690,45200,45610,0.808689761673242,0.8080695039226473,53,52,1953,2272,1,4,0,"[1250, 710, 210, 680, -160]",False
+hist_gradient_boosting,HGB lr=0.05 leaves=63,36410,35290,-1120,35080,34330,0.9007997595869771,0.8998217317887849,40,36,1641,1729,4,1,0,"[670, -380, -180, -840, -390]",True

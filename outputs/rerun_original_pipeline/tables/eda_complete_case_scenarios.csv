@@ -1,0 +1,6 @@
+drop_predictors_missing_above,predictors_kept,complete_rows,complete_pos,complete_neg
+1.0,170,591,76,515
+0.5,162,20915,183,20732
+0.2,146,47865,327,47538
+0.1,142,54143,405,53738
+0.05,128,55936,596,55340

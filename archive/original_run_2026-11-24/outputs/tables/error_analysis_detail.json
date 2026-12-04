@@ -1,0 +1,12 @@
+{
+  "FN_scores_sorted": [
+    1e-05,
+    2e-05,
+    0.00012,
+    0.00015,
+    0.00025
+  ],
+  "FN_within_factor_2_of_threshold": 1,
+  "FN_below_0.001": 5,
+  "FP_scores_above_0.5": 15
+}

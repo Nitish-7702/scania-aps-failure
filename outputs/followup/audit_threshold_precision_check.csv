@@ -1,0 +1,7 @@
+model,threshold,min_relative_gap_score_to_threshold,scores_within_6sf_rounding_of_threshold,ge_and_gt_rules_agree
+LR selected (LR C=0.1 log1p) @0.50,0.5,0.00072600000000000442,0,True
+LR selected (LR C=0.1 log1p) @validation threshold,0.02866428190689109,0.0008867514348160964,0,True
+LR Q1 alternative (LR C=0.1 log1p + n_missing) @its validation threshold,0.017579125894294844,0.00077217182394493408,0,True
+HGB selected (HGB lr=0.05 leaves=63 + n_missing) @0.50,0.5,0.0048880000000000035,0,True
+HGB selected (HGB lr=0.05 leaves=63 + n_missing) @validation threshold,0.00048074320353861001,0.00010150213467569513,0,True
+HGB Q1 alternative (HGB lr=0.05 leaves=63) @its validation threshold,0.00053744066034311865,0.0021943625480967247,0,True

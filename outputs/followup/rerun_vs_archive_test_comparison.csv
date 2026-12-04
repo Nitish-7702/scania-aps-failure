@@ -1,0 +1,9 @@
+model,TP_archived,TP_rerun,FP_archived,FP_rerun,FN_archived,FN_rerun,TN_archived,TN_rerun,total_cost_archived,total_cost_rerun,threshold_archived,threshold_rerun,counts_identical
+Benchmark: flag no records,0,0,0,0,375,375,15625,15625,187500,187500,,,True
+Benchmark: flag every record,375,375,15625,15625,0,0,0,0,156250,156250,,,True
+LR selected (LR C=0.1 log1p) @0.50,252,252,35,35,123,123,15590,15590,61850,61850,0.5,0.5,True
+LR selected (LR C=0.1 log1p) @validation threshold,355,355,485,485,20,20,15140,15140,14850,14850,0.028664281906891,0.028664281906891,True
+LR Q1 alternative (LR C=0.1 log1p + n_missing) @its validation threshold,361,361,638,638,14,14,14987,14987,13380,13380,0.017579125894294799,0.017579125894294799,True
+HGB selected (HGB lr=0.05 leaves=63 + n_missing) @0.50,290,290,15,15,85,85,15610,15610,42650,42650,0.5,0.5,True
+HGB selected (HGB lr=0.05 leaves=63 + n_missing) @validation threshold,370,370,540,540,5,5,15085,15085,7900,7900,0.00048074320353859998,0.00048074320353859998,True
+HGB Q1 alternative (HGB lr=0.05 leaves=63) @its validation threshold,367,367,520,520,8,8,15105,15105,9200,9200,0.0005374406603431,0.0005374406603431,True

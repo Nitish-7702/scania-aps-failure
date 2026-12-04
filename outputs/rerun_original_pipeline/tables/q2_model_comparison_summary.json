@@ -1,0 +1,14 @@
+{
+  "LR_config": "LR C=0.1 log1p",
+  "HGB_config": "HGB lr=0.05 leaves=63 + n_missing",
+  "LR_crossfit_cost_total": 46030,
+  "HGB_crossfit_cost_total": 35290,
+  "LR_pooled_oof_cost": 45200,
+  "HGB_pooled_oof_cost": 34330,
+  "LR_oof_AP": 0.808689761673242,
+  "HGB_oof_AP": 0.8998217317887849,
+  "folds_HGB_cheaper": 5,
+  "mean_fold_difference": -2148.0,
+  "sd_fold_difference": 1254.6593163086145,
+  "recommended_algorithm_from_training_data": "hist_gradient_boosting"
+}

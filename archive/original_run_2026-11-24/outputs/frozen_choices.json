@@ -1,0 +1,45 @@
+{
+  "frozen_at_unix": 1795539349.8506012,
+  "seed": 42,
+  "features_dropped": [
+    "cd_000"
+  ],
+  "recommended_algorithm": "hist_gradient_boosting",
+  "models": {
+    "logistic_regression": {
+      "config": "LR C=0.1 log1p",
+      "params": {
+        "C": 0.1,
+        "log_transform": true
+      },
+      "missing_count": false,
+      "threshold": 0.02866428190689109,
+      "pooled_oof_cost_at_threshold": 45200,
+      "alt_config": "LR C=0.1 log1p + n_missing",
+      "alt_missing_count": true,
+      "alt_threshold": 0.017579125894294844
+    },
+    "hist_gradient_boosting": {
+      "config": "HGB lr=0.05 leaves=63 + n_missing",
+      "params": {
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 63
+      },
+      "missing_count": true,
+      "threshold": 0.00048074320353861,
+      "pooled_oof_cost_at_threshold": 34330,
+      "alt_config": "HGB lr=0.05 leaves=63",
+      "alt_missing_count": false,
+      "alt_threshold": 0.0005374406603431187
+    }
+  },
+  "test_comparisons_prespecified": [
+    "Benchmark: flag no records",
+    "Benchmark: flag every record",
+    "LR selected @0.50",
+    "LR selected @validation threshold",
+    "HGB selected @0.50",
+    "HGB selected @validation threshold",
+    "Q1 alternative of each selected model @its own validation threshold (reported, not used for choice)"
+  ]
+}

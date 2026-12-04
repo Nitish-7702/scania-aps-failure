@@ -1,0 +1,52 @@
+{
+  "threshold_default": 0.5,
+  "threshold_selected": 0.00048074320353861,
+  "flagged_at_default": 305,
+  "flagged_at_selected": 910,
+  "additional_inspections": 605,
+  "additional_faults_caught": 80,
+  "additional_false_alarms": 525,
+  "faults_missed_default": 85,
+  "faults_missed_selected": 5,
+  "cost_default": 42650,
+  "cost_selected": 7900,
+  "cost_saving": 34750,
+  "saving_from_fewer_misses": 40000,
+  "cost_of_additional_false_alarms": 5250,
+  "share_of_records_inspected_selected": 0.056875,
+  "share_of_records_inspected_default": 0.0190625,
+  "alerts_that_were_APS_faults_selected": 370,
+  "precision_selected": 0.4065934065934066,
+  "precision_of_the_additional_inspections": 0.1322314049586777,
+  "threshold_selected_type": "boosting model score cut-off (validation-selected); not a calibrated probability",
+  "break_even_fault_probability_for_an_inspection": 0.0196078431372549,
+  "break_even_note": "theoretical break-even under the challenge costs, 10 / (500 + 10); it would apply to a calibrated probability of an APS fault. Score calibration was not evaluated in this project, so it is compared only with observed fault rates, not with the score cut-off.",
+  "observed_fault_rate_among_additional_inspections": 0.1322314049586777,
+  "inspections_per_fault_caught_selected": 2.4594594594594597,
+  "validation_pooled_oof": {
+    "flagged_at_default": 823,
+    "flagged_at_selected": 2699,
+    "additional_inspections": 1876,
+    "additional_faults_caught": 214,
+    "additional_false_alarms": 1662,
+    "cost_default": 124710,
+    "cost_selected": 34330,
+    "cost_saving": 90380
+  },
+  "threshold_recomputed_from_archived_oof": {
+    "logistic_regression": {
+      "archived_threshold": 0.02866428190689109,
+      "recomputed": 0.028664250000000002,
+      "archived_cost": 45200,
+      "recomputed_cost": 45200,
+      "relative_difference": 1.1131236844238692e-06
+    },
+    "hist_gradient_boosting": {
+      "archived_threshold": 0.00048074320353861,
+      "recomputed": 0.000480743,
+      "archived_cost": 34330,
+      "recomputed_cost": 34330,
+      "relative_difference": 4.2338322936917876e-07
+    }
+  }
+}

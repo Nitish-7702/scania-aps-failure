@@ -1,0 +1,7 @@
+model,archived_AP_full_precision_scores,AP_from_saved_6sf_scores,abs_difference
+LR selected (LR C=0.1 log1p) @0.50,0.86755916698411484,0.8675625622975095,3.3953133946607039e-06
+LR selected (LR C=0.1 log1p) @validation threshold,0.86755916698411484,0.8675625622975095,3.3953133946607039e-06
+LR Q1 alternative (LR C=0.1 log1p + n_missing) @its validation threshold,0.86788615686123427,0.86788771694773403,1.5600864997633579e-06
+HGB selected (HGB lr=0.05 leaves=63 + n_missing) @0.50,0.92750788337423162,0.92750815273450116,2.6936026953361392e-07
+HGB selected (HGB lr=0.05 leaves=63 + n_missing) @validation threshold,0.92750788337423162,0.92750815273450116,2.6936026953361392e-07
+HGB Q1 alternative (HGB lr=0.05 leaves=63) @its validation threshold,0.92713081051741075,0.92713081051741075,0

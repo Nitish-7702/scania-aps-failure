@@ -1,0 +1,43 @@
+{
+  "zip_sha256": "5504d0402f54faaf97ac0ca085a621645763f5cfea2eb29c592b057d43d4db89",
+  "members": [
+    "aps_failure_test_set.csv",
+    "aps_failure_training_set.csv",
+    "aps_failure_description.txt"
+  ],
+  "files": {
+    "train": {
+      "member": "aps_failure_training_set.csv",
+      "sha256": "bb484302e3a3a1c8ef5e1f0129c4dc7cbd58f350867f95b575461ca21ab6b9da",
+      "header_line_number_1based": 21,
+      "preamble_lines_skipped": 20
+    },
+    "test": {
+      "member": "aps_failure_test_set.csv",
+      "sha256": "2cdf6f7661c7b4c63333c93cdec36a3a82350176b604a2312cf82799fb2712f3",
+      "header_line_number_1based": 21,
+      "preamble_lines_skipped": 20
+    }
+  },
+  "observed": {
+    "train_rows": 60000,
+    "train_pos": 1000,
+    "test_rows": 16000,
+    "test_pos": 375,
+    "n_columns": 171,
+    "n_predictors": 170
+  },
+  "expected": {
+    "train_rows": 60000,
+    "train_pos": 1000,
+    "test_rows": 16000,
+    "test_pos": 375,
+    "n_columns": 171,
+    "n_predictors": 170
+  },
+  "column_order_identical": true,
+  "train_neg": 59000,
+  "test_neg": 15625,
+  "test_missing_cells": 228680,
+  "test_duplicate_rows": 0
+}

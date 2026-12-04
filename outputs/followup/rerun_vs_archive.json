@@ -1,0 +1,90 @@
+{
+  "archived_environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v819-x86_64-with-glibc2.39",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "cpu_count": 2
+  },
+  "rerun_environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v819-x86_64-with-glibc2.39",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "cpu_count": 2
+  },
+  "models": {
+    "logistic_regression": {
+      "config_same": true,
+      "params_same": true,
+      "missing_count_same": true,
+      "archived_threshold": 0.02866428190689109,
+      "rerun_threshold": 0.02866428190689109,
+      "threshold_identical": true,
+      "archived_alt_threshold": 0.017579125894294844,
+      "rerun_alt_threshold": 0.017579125894294844
+    },
+    "hist_gradient_boosting": {
+      "config_same": true,
+      "params_same": true,
+      "missing_count_same": true,
+      "archived_threshold": 0.00048074320353861,
+      "rerun_threshold": 0.00048074320353861,
+      "threshold_identical": true,
+      "archived_alt_threshold": 0.0005374406603431187,
+      "rerun_alt_threshold": 0.0005374406603431187
+    }
+  },
+  "test_scores_max_relative_difference": {
+    "logistic_regression_selected": 4.9021503658807056e-06,
+    "logistic_regression_alt": 4.945205537882752e-06,
+    "hist_gradient_boosting_selected": 4.971075195672044e-06,
+    "hist_gradient_boosting_alt": 4.9561599459246186e-06
+  },
+  "oof_scores_max_relative_difference": {
+    "LR C=0.01 raw": 4.958126948879625e-06,
+    "LR C=0.1 raw": 4.943946969276293e-06,
+    "LR C=1.0 raw": 4.93321541938182e-06,
+    "LR C=0.01 log1p": 4.946935583619235e-06,
+    "LR C=0.1 log1p": 4.97023324050388e-06,
+    "LR C=1.0 log1p": 4.970497327906295e-06,
+    "HGB lr=0.05 leaves=15": 4.979277623032902e-06,
+    "HGB lr=0.05 leaves=31": 4.970333784643002e-06,
+    "HGB lr=0.05 leaves=63": 4.961111820808207e-06,
+    "HGB lr=0.1 leaves=15": 4.991364431290415e-06,
+    "HGB lr=0.1 leaves=31": 4.92207532215043e-06,
+    "HGB lr=0.1 leaves=63": 4.983670915001271e-06,
+    "LR C=0.1 log1p + n_missing": 4.970684397710129e-06,
+    "HGB lr=0.05 leaves=63 + n_missing": 4.963537334817504e-06
+  },
+  "test_rows_all_counts_identical": true,
+  "cv_grid_identical": true,
+  "headline_archived": {
+    "faults_caught": 370,
+    "faults_missed": 5,
+    "unnecessary_inspections": 540,
+    "total_cost": 7900,
+    "threshold": 0.00048074320353861
+  },
+  "headline_rerun": {
+    "faults_caught": 370,
+    "faults_missed": 5,
+    "unnecessary_inspections": 540,
+    "total_cost": 7900,
+    "threshold": 0.00048074320353861
+  },
+  "rerun_threshold_effect_on_test": {
+    "flagged_at_0.50": 305,
+    "flagged_at_selected": 910,
+    "additional_inspections": 605,
+    "additional_faults_caught": 80,
+    "additional_false_alarms": 525,
+    "cost_change": -34750,
+    "pct_change": -81.47713950762017
+  },
+  "max_score_rel_diff_is_within_6sf_rounding": true
+}

@@ -1,0 +1,70 @@
+{
+  "purpose": "Pre-release portability check of notebooks/Scania_APS_Colab.ipynb (2 Dec 2026). Two local runs in separate Python 3.12 virtual environments on the same Linux machine; NOT a Google-hosted Colab runtime. Executed notebooks and their full outputs were working files and are not included.",
+  "commands": "jupyter nbconvert --to notebook --execute notebooks/Scania_APS_Colab.ipynb, run from notebooks/ with each virtual environment's own Jupyter",
+  "runs": {
+    "archived_run_of_record": {
+      "environment": {
+        "python": "3.13.18",
+        "numpy": "2.5.3",
+        "pandas": "3.0.5",
+        "scikit-learn": "1.9.1",
+        "matplotlib": "3.11.2"
+      },
+      "selected_boosting_config": "HGB lr=0.05 leaves=63 + n_missing",
+      "boosting_score_cutoff": 0.00048074320353861,
+      "boosting_test": {
+        "TP": 370,
+        "FN": 5,
+        "FP": 540,
+        "TN": 15085,
+        "cost": 7900
+      },
+      "selected_logistic_config": "LR C=0.1 log1p",
+      "logistic_test_cost": 14850
+    },
+    "check_1_older_colab_style_versions": {
+      "environment": {
+        "python": "3.12.3",
+        "numpy": "2.0.2",
+        "pandas": "2.2.2",
+        "scikit-learn": "1.6.1",
+        "matplotlib": "3.10.0"
+      },
+      "selected_boosting_config": "HGB lr=0.1 leaves=63 + n_missing",
+      "boosting_score_cutoff": 1.1195426451684079e-05,
+      "boosting_test": {
+        "TP": 364,
+        "FN": 11,
+        "FP": 476,
+        "TN": 15149,
+        "cost": 10260
+      },
+      "selected_logistic_config": "LR C=0.1 log1p",
+      "logistic_test_cost": 14850
+    },
+    "check_2_python_3_12_archived_versions": {
+      "environment": {
+        "python": "3.12.3",
+        "numpy": "2.5.3",
+        "pandas": "3.0.5",
+        "scikit-learn": "1.9.1",
+        "matplotlib": "3.11.2",
+        "scipy": "1.18.1"
+      },
+      "selected_boosting_config": "HGB lr=0.05 leaves=63 + n_missing",
+      "boosting_score_cutoff": 0.00048074320353861,
+      "boosting_test": {
+        "TP": 370,
+        "FN": 5,
+        "FP": 540,
+        "TN": 15085,
+        "cost": 7900
+      },
+      "selected_logistic_config": "LR C=0.1 log1p",
+      "logistic_test_cost": 14850
+    }
+  },
+  "check_2_cv_grid_identical_to_archive": true,
+  "finding": "With the archived package versions on Python 3.12 every choice and result matched the archive. With scikit-learn 1.6.1 / pandas 2.2.2 / numpy 2.0.2 the selected logistic regression was unchanged, but the boosting validation costs differed, a different boosting setting was selected (learning rate 0.1 instead of 0.05) and its official-test cost was 10,260 (364 caught, 11 missed, 476 false alarms) instead of 7,900. Boosting remained cheaper than selected logistic regression (14,850). The result of record remains the archived run; no choice was changed.",
+  "grid_table": "outputs/followup/version_sensitivity_cv_grid.csv"
+}
